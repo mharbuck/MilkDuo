@@ -1,0 +1,14 @@
+[Unit]
+Description=Start Network and Time Sync and TTYD Service
+After=default.target
+
+[Service]
+ExecStart=/bin/bash /root/start.sh
+# WorkingDirectory=/home/myuser/my_app/
+Restart=on-failure
+#wqStandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=default.target
+
